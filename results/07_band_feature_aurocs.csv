@@ -1,0 +1,9 @@
+,flagged vs AF low  (want high),AF good vs AF low  (want high),SR good vs SR low  (want high),SR good vs AF good (want LOW)
+frac_drift,0.6908,0.7472,0.825,0.6488
+frac_heart,0.6958,0.7563,0.8249,0.6379
+frac_high,0.5647,0.6057,0.5476,0.5978
+spec_conc,0.6503,0.7541,0.9416,0.8882
+spec_entropy,0.5626,0.6786,0.9275,0.8769
+ibi_cv,0.8135,0.8841,0.9683,0.8811
+template_corr,0.7002,0.8174,0.9554,0.7976
+template_corr_trim,0.7376,0.8293,0.9269,0.7323

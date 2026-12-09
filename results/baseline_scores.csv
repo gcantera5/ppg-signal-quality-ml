@@ -1,0 +1,7 @@
+,AUROC,PR-AUC,precision,recall,F1
+Logistic regression,0.966,0.83,0.603,0.861,0.709
+Random forest,0.976,0.866,0.626,0.892,0.736
+"Random forest, no ibi_cv",0.961,0.817,0.577,0.839,0.684
+"Random forest, no template_corr",0.964,0.823,0.569,0.86,0.685
+"Random forest, no template_corr or ibi_cv",0.926,0.709,0.457,0.769,0.574
+"Random forest, + ECG hr_err",0.976,0.866,0.629,0.893,0.738

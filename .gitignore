@@ -1,0 +1,14 @@
+# --- MIMIC-III-Ext-PPG data: credentialed under the PhysioNet DUA, never commit ---
+data/
+wget-log
+
+# Results files with per-window rows or patient IDs (derived MIMIC data)
+results/**/*oof_predictions*.csv
+results/**/*sample*.csv
+results/**/patient_medians.csv
+
+# Python / Jupyter / OS clutter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

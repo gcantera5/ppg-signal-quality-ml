@@ -1,0 +1,4 @@
+,AUROC,PR-AUC,F1,AF good flagged %,AF low caught %,SR good flagged %,SR low caught %,STACH good flagged %,STACH low caught %
+baseline,0.9756,0.8662,0.7359,21.3222,93.7637,5.4891,87.2789,5.1927,82.1083
+trimmed instead of fixed,0.9731,0.8569,0.7316,19.2669,91.9461,5.4433,85.1197,5.222,79.8356
+fixed + trimmed,0.9763,0.87,0.7465,18.5195,93.0586,5.2305,86.8686,4.7454,82.3017
